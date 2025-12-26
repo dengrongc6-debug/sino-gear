@@ -1,6 +1,15 @@
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import React, { useState } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const RefinementPrograms = () => {
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const navigate = useNavigate();
+
+  const handleVehicleClick = (vehicleId: string) => {
+    navigate(`/vehicle/${vehicleId}`);
+  };
+
   const models = [
     {
       name: "BYD SONG PLUS DMI",
@@ -33,7 +42,11 @@ const RefinementPrograms = () => {
         <div className="relative">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {models.map((model, index) => (
-              <div key={index} className="group cursor-pointer">
+              <div 
+                key={index}
+                onClick={() => handleVehicleClick(model.name)}
+                className="group cursor-pointer"
+              >
                 <div className="mb-4 overflow-hidden">
                   <img
                     src={model.image}

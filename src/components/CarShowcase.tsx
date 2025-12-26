@@ -1,6 +1,15 @@
-import React from 'react'
+import React, { useState } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const CarShowcase = () => {
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const navigate = useNavigate();
+
+  const handleVehicleClick = (vehicleId: string) => {
+    navigate(`/vehicle/${vehicleId}`);
+  };
+
   const carModels = [
     {
       name: "LEOPARD 5",
@@ -61,9 +70,12 @@ const CarShowcase = () => {
               <div className="p-6 text-center bg-white">
                 <h3 className="text-xl font-bold text-black mb-2">{car.name}</h3>
                 <p className="text-gray-600 mb-4">{car.description}</p>
-                <button className="bg-black text-white px-6 py-2 font-semibold uppercase tracking-wider hover:bg-gray-800 transition-colors">
-                  EXPLORE
-                </button>
+                <button 
+                    onClick={() => handleVehicleClick(car.id)}
+                    className="bg-black text-white px-6 py-2 font-semibold uppercase tracking-wider hover:bg-gray-800 transition-colors"
+                  >
+                    EXPLORE
+                  </button>
               </div>
             </div>
           ))}

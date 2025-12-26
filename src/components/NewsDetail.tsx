@@ -186,13 +186,17 @@ const NewsDetail = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <div className="relative h-96 bg-gray-900">
-        <img
-          src={newsData.image}
-          alt={newsData.title}
-          className="w-full h-full object-cover opacity-70"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+      <div className="relative h-96 bg-gradient-to-b from-gray-900 to-gray-800">
+        {/* Top Image Banner */}
+        <div className="absolute top-0 left-0 right-0 h-24 bg-gradient-to-b from-black/80 to-transparent">
+          <div className="flex items-center justify-center h-full">
+            <img
+              src="/sinogear_export_lineup_2025.png"
+              alt="Sino Gear Logo"
+              className="h-16 w-auto object-contain"
+            />
+          </div>
+        </div>
         
         {/* Back Button */}
         <div className="absolute top-8 left-8">

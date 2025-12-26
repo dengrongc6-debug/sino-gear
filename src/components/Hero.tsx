@@ -7,22 +7,22 @@ const Hero = () => {
     {
       image: '/jetour-traveler-sunset.jpg',
       title: 'JETOUR TRAVELER',
-      link: '/product/jetour-traveler',
+      link: '/vehicle/jetour-traveler',
     },
     {
       image: '/avita-06.jpg',
       title: 'AVITA 06',
-      link: '/product/avita-06',
+      link: '/vehicle/avita-06',
     },
     {
       image: '/shenlan-s05.jpg',
       title: 'DEEPAL S05',
-      link: '/product/deepal-s05',
+      link: '/vehicle/deepal-s05',
     },
     {
       image: '/tank-400.jpg',
       title: 'TANK 400',
-      link: '/product/tank-400',
+      link: '/vehicle/tank-400',
     },
   ]
 

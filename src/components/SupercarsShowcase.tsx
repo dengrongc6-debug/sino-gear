@@ -1,6 +1,13 @@
+import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 
 const SupercarsShowcase = () => {
+  const navigate = useNavigate();
+
+  const handleVehicleClick = (vehicleId: string) => {
+    navigate(`/vehicle/${vehicleId}`);
+  };
   const equipment = [
     {
       name: "TOYOTA COROLLA",
@@ -13,14 +20,14 @@ const SupercarsShowcase = () => {
       image: "/现代伊兰特白底.png"
     },
     {
-      name: "SinoGear AE-SPORT 3D",
+      name: "BMW iX3",
       subtitle: "Sports Car Series - Porsche 911 Turbo",
-      image: "autoexport-sport-3d-porsche-911-turbo.jpg"
+      image: "/宝马ix3白底.png"
     },
     {
-      name: "SinoGear AE-ELITE PRO",
+      name: "AUDI E5 SPORTBACK",
       subtitle: "Elite Car Series - McLaren 720S",
-      image: "autoexport-elite-pro-mclaren-720s.jpg"
+      image: "/奥迪E5.png"
     }
   ]
 
@@ -33,7 +40,11 @@ const SupercarsShowcase = () => {
         </div>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
           {equipment.map((item, index) => (
-            <div key={index} className="group cursor-pointer">
+            <div 
+              key={index}
+              onClick={() => handleVehicleClick(item.name.toLowerCase().replace(' ', '-'))}
+              className="group cursor-pointer"
+            >
               <div className="mb-6 overflow-hidden">
                 <img
                   src={item.image}

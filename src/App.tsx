@@ -7,6 +7,7 @@ import LatestNews from './components/LatestNews'
 import CarShowcase from './components/CarShowcase'
 import RefinementPrograms from './components/RefinementPrograms'
 import SupercarsShowcase from './components/SupercarsShowcase'
+import Footer from './components/Footer'
 
 const App = () => {
   const navigate = useNavigate()
@@ -23,6 +24,7 @@ const App = () => {
       <CarShowcase />
       <RefinementPrograms />
       <SupercarsShowcase />
+      <Footer />
     </div>
   )
 }

@@ -96,7 +96,10 @@ const LatestNews: React.FC<LatestNewsProps> = ({ navigateToNews }) => {
             {/* Text Overlay */}
             <div className="absolute inset-0 flex flex-col justify-center items-center text-white z-10">
               <h3 className="text-4xl md:text-5xl font-bold mb-4 text-center">SINO GEAR TRADE CENTER</h3>
-              <button className="bg-white text-black px-8 py-3 font-semibold uppercase tracking-wider hover:bg-gray-200 transition-colors">
+              <button 
+                onClick={() => navigate('/vehicle/tank-700')}
+                className="bg-white text-black px-8 py-3 font-semibold uppercase tracking-wider hover:bg-gray-200 transition-colors"
+              >
                 TANK 700
               </button>
             </div>
